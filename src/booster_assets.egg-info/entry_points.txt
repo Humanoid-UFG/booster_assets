@@ -1,0 +1,2 @@
+[console_scripts]
+booster-assets = booster_assets.cli:main
